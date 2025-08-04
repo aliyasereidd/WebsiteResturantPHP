@@ -17,7 +17,6 @@ while giving admins and staff the tools to manage daily operations with ease and
 - 🧠 PHP (Laravel Framework)
 - 🗄️ MySQL Database
 - 💻 HTML, CSS, Bootstrap
-- 🔄 AJAX for live updates & notifications
 
 ---
 
